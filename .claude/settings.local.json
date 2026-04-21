@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(openspec instructions *)",
+      "Bash(openspec status *)",
+      "Bash(npm install *)",
+      "Bash(npx jest *)",
+      "Bash(npm run *)"
+    ]
+  }
+}

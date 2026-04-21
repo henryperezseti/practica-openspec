@@ -1,0 +1,49 @@
+schema: spec-driven
+
+context: |
+  ## Project
+  SplitEasy — a client-side expense-splitting calculator (MVP).
+  Users create a group, log expenses (name, amount, who paid), and get a simplified debt summary they can export as text or PDF.
+  No backend, no database — all state lives in memory/session.
+
+  ## Tech Stack
+  - Framework: Next.js 14 (App Router)
+  - Language: TypeScript (strict mode)
+  - Styling: Tailwind CSS
+  - State: React Context
+  - Business logic: greedy debt-simplification algorithm, runs entirely on the client
+  - PDF export: jsPDF
+  - Testing: Jest + React Testing Library (minimum 80% coverage)
+  - Linting/formatting: ESLint + Prettier
+  - Deploy: Vercel (free tier)
+
+  ## Conventions
+  - Identifiers (variables, functions, components) in English, descriptive names
+  - No magic numbers — use named constants
+  - Small, single-responsibility functions and components (SOLID principles)
+  - No obvious comments — code should be self-documenting
+  - TypeScript interfaces kept small and specific (Interface Segregation)
+  - Dependencies injected, not instantiated directly inside components
+  - Run tests: `npm run test`
+  - Run linter: `npm run lint`
+
+  ## What is in scope for the MVP
+  - Create a group with named participants
+  - Record expenses (name, amount, payer)
+  - Automatic debt calculation and simplification
+  - Export summary as plain text or downloadable PDF
+
+  ## What is out of scope for the MVP
+  - Backend or persistent storage of any kind
+  - User authentication
+  - Multi-currency support
+
+# Per-artifact rules (optional)
+# Add custom rules for specific artifacts.
+# Example:
+#   rules:
+#     proposal:
+#       - Keep proposals under 500 words
+#       - Always include a "Non-goals" section
+#     tasks:
+#       - Break tasks into chunks of max 2 hours
